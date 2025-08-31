@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "330307091127",
+    "project_id": "apphomework-50be2",
+    "storage_bucket": "apphomework-50be2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:330307091127:android:17800b21d3dc7530cceb32",
+        "android_client_info": {
+          "package_name": "com.unibyte.learnmate"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDT8YY0ovQHaFrpfSgcMyzzQRSsGUZbnu8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
